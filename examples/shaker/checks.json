@@ -1,0 +1,37 @@
+[
+ {
+  "check": "Every part is sealed",
+  "ok": true,
+  "detail": "no open edges"
+ },
+ {
+  "check": "Artifact hunt: no holes or gaps from 47 directions",
+  "ok": true,
+  "detail": "clean"
+ },
+ {
+  "check": "Outline matches the photo",
+  "ok": true,
+  "detail": "98.9% the same"
+ },
+ {
+  "check": "The top reads: AG1",
+  "ok": true,
+  "detail": "100% of the words"
+ },
+ {
+  "check": "The back reads: 450ml, 350ml, 250ml",
+  "ok": true,
+  "detail": "100% of the words"
+ },
+ {
+  "check": "Proportions match the photos",
+  "ok": true,
+  "detail": "3.03 to 1 (photos: 3.04 ± 0.06)"
+ },
+ {
+  "check": "The file is small enough to use (40 MB)",
+  "ok": true,
+  "detail": "11.6 MB"
+ }
+]

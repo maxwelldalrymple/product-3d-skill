@@ -1,0 +1,114 @@
+{
+ "kind": "printed_scoop",
+ "src": "YOUR/src",
+ "bowl_r": 2.2,
+ "depth": 2.45,
+ "length": 13.4,
+ "handle": [
+  [
+   1.9,
+   1.08
+  ],
+  [
+   2.05,
+   0.94
+  ],
+  [
+   2.2,
+   0.83
+  ],
+  [
+   2.4,
+   0.735
+  ],
+  [
+   2.65,
+   0.665
+  ],
+  [
+   2.95,
+   0.632
+  ],
+  [
+   4,
+   0.672
+  ],
+  [
+   5.18,
+   0.742
+  ],
+  [
+   8.03,
+   0.895
+  ],
+  [
+   10.3,
+   0.995
+  ],
+  [
+   10.78,
+   1.01
+  ]
+ ],
+ "end_bulge": 0.47,
+ "hole": [
+  10.38,
+  0.22
+ ],
+ "colour_bgr": [
+  55,
+  55,
+  10
+ ],
+ "print": {
+  "photo": "scoop2/01_3788d31b.png",
+  "corners": [
+   [
+    410.2954545454545,
+    474.16999999999996
+   ],
+   [
+    864.2840909090909,
+    476.1
+   ],
+   [
+    864.2840909090909,
+    579.6
+   ],
+   [
+    410.2954545454545,
+    577.67
+   ]
+  ],
+  "half": 1.1,
+  "area": [
+   0.31,
+   0.26,
+   0.81,
+   0.78
+  ],
+  "box": [
+   2.1,
+   -1.1,
+   11.75,
+   1.1
+  ]
+ },
+ "outline_photo": "scoop/01_c08fea9e.png",
+ "span_cm": 13.457556935817806,
+ "reads": {
+  "top": [
+   "DAILY NUTRITION",
+   "GUT HEALTH SUPPORT"
+  ]
+ },
+ "unseen": [
+  "underside of the handle: no photo, left plain"
+ ],
+ "size_how": "estimated: a 4.4 cm bowl holds about 13 g of powder; measure it to be exact",
+ "hunt": {
+  "tunnels": {
+   "handle": 1
+  }
+ }
+}

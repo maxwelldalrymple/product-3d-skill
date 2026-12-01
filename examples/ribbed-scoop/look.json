@@ -1,0 +1,235 @@
+{
+ "model_sha256": "042497db0291008aa0ce3e0605be93f2d39aa9461cc360f14c836539e64f6ceb",
+ "parts": {
+  "cup": {
+   "openings": {
+    "ok": true,
+    "saw": "looked down inside from every side: smooth, shadow only"
+   },
+   "under": {
+    "ok": true,
+    "saw": "smooth, no fan"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "rounded evenly"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "rim smooth all round"
+   },
+   "joins": {
+    "ok": true,
+    "saw": "meets its neighbour, nothing pokes through"
+   },
+   "ends": {
+    "ok": true,
+    "saw": "ends rounded and closed"
+   },
+   "repeats": {
+    "ok": "none",
+    "saw": "nothing repeated"
+   },
+   "prints": {
+    "ok": "none",
+    "saw": "no print on this part"
+   },
+   "clear": {
+    "ok": "none",
+    "saw": "not see-through"
+   },
+   "metal": {
+    "ok": "none",
+    "saw": "not metal"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "plain, same material all round"
+   }
+  },
+  "edge_a": {
+   "openings": {
+    "ok": "none",
+    "saw": "solid bar"
+   },
+   "under": {
+    "ok": true,
+    "saw": "smooth, no fan"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "rounded evenly"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "rim smooth all round"
+   },
+   "joins": {
+    "ok": true,
+    "saw": "meets its neighbour, nothing pokes through"
+   },
+   "ends": {
+    "ok": true,
+    "saw": "bar ends closed"
+   },
+   "repeats": {
+    "ok": "none",
+    "saw": "nothing repeated"
+   },
+   "prints": {
+    "ok": "none",
+    "saw": "no print on this part"
+   },
+   "clear": {
+    "ok": "none",
+    "saw": "not see-through"
+   },
+   "metal": {
+    "ok": "none",
+    "saw": "not metal"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "plain, same material all round"
+   }
+  },
+  "edge_b": {
+   "openings": {
+    "ok": "none",
+    "saw": "solid bar"
+   },
+   "under": {
+    "ok": true,
+    "saw": "smooth, no fan"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "rounded evenly"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "rim smooth all round"
+   },
+   "joins": {
+    "ok": true,
+    "saw": "meets its neighbour, nothing pokes through"
+   },
+   "ends": {
+    "ok": true,
+    "saw": "bar ends closed"
+   },
+   "repeats": {
+    "ok": "none",
+    "saw": "nothing repeated"
+   },
+   "prints": {
+    "ok": "none",
+    "saw": "no print on this part"
+   },
+   "clear": {
+    "ok": "none",
+    "saw": "not see-through"
+   },
+   "metal": {
+    "ok": "none",
+    "saw": "not metal"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "plain, same material all round"
+   }
+  },
+  "handle": {
+   "openings": {
+    "ok": "none",
+    "saw": "solid"
+   },
+   "under": {
+    "ok": true,
+    "saw": "smooth, no fan"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "rounded evenly"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "rim smooth all round"
+   },
+   "joins": {
+    "ok": true,
+    "saw": "meets its neighbour, nothing pokes through"
+   },
+   "ends": {
+    "ok": true,
+    "saw": "ends rounded and closed"
+   },
+   "repeats": {
+    "ok": "none",
+    "saw": "nothing repeated"
+   },
+   "prints": {
+    "ok": "none",
+    "saw": "no print on this part"
+   },
+   "clear": {
+    "ok": "none",
+    "saw": "not see-through"
+   },
+   "metal": {
+    "ok": "none",
+    "saw": "not metal"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "plain, same material all round"
+   }
+  },
+  "rib": {
+   "openings": {
+    "ok": "none",
+    "saw": "solid bar"
+   },
+   "under": {
+    "ok": true,
+    "saw": "smooth, no fan"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "rounded evenly"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "rim smooth all round"
+   },
+   "joins": {
+    "ok": true,
+    "saw": "meets its neighbour, nothing pokes through"
+   },
+   "ends": {
+    "ok": true,
+    "saw": "bar ends closed"
+   },
+   "repeats": {
+    "ok": "none",
+    "saw": "nothing repeated"
+   },
+   "prints": {
+    "ok": "none",
+    "saw": "no print on this part"
+   },
+   "clear": {
+    "ok": "none",
+    "saw": "not see-through"
+   },
+   "metal": {
+    "ok": "none",
+    "saw": "not metal"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "plain, same material all round"
+   }
+  }
+ }
+}

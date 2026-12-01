@@ -1,0 +1,7 @@
+{
+ "shape": "stick",
+ "height_cm": 14.9,
+ "depth_ratio": 0.43,
+ "depth_how": "estimated so 30 fit the box, four across and eight deep",
+ "size_how": "estimated from four sticks side by side across the box front; measure it to be exact"
+}

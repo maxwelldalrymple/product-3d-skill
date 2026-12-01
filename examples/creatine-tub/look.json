@@ -1,0 +1,51 @@
+{
+ "model_sha256": "d6fc149d732efc42caad2561580bf995ca69894e490ce4fbd097efe0dab4f680",
+ "parts": {
+  "product": {
+   "openings": {
+    "ok": "none",
+    "saw": "closed pack, nothing open"
+   },
+   "under": {
+    "ok": true,
+    "saw": "one even colour, no fan or seam"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "all even, none black or pinched"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "top and bottom edges smooth all round"
+   },
+   "joins": {
+    "ok": true,
+    "saw": "lid gap even all round"
+   },
+   "ends": {
+    "ok": "none",
+    "saw": "no rope, stick or strap"
+   },
+   "repeats": {
+    "ok": true,
+    "saw": "lid ribs even all round"
+   },
+   "prints": {
+    "ok": true,
+    "saw": "crisp on the sheet and close up, not mirrored or doubled"
+   },
+   "clear": {
+    "ok": "none",
+    "saw": "nothing see-through"
+   },
+   "metal": {
+    "ok": "none",
+    "saw": "no metal"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "back plain; the clear seal band seen at the front is the photo's own"
+   }
+  }
+ }
+}

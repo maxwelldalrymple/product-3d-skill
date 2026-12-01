@@ -1,0 +1,36 @@
+{
+ "kind": "open_box",
+ "box": "YOUR/model.glb",
+ "stick": "YOUR/model.glb",
+ "box_cm": [
+  10.35,
+  16.9,
+  9.0
+ ],
+ "across": 4,
+ "deep": 8,
+ "count": 30,
+ "stick_cm": [
+  2.6,
+  14.9
+ ],
+ "above": 6.1,
+ "reads": {
+  "front": [
+   "AGZ",
+   "Nightly",
+   "Rest",
+   "Restore",
+   "CHOCOLATE"
+  ]
+ },
+ "unseen": [
+  "inside of the box (plain board)",
+  "box sides and back",
+  "stick backs"
+ ],
+ "size_how": "as the box and the stick; sticks stand 6.1 cm above the rim like the brand photo (the real box may hold them lower)",
+ "hunt": {
+  "pocket": true
+ }
+}

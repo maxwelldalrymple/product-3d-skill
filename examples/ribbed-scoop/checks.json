@@ -1,0 +1,22 @@
+[
+ {
+  "check": "Every part is sealed",
+  "ok": true,
+  "detail": "no open edges"
+ },
+ {
+  "check": "Artifact hunt: no holes or gaps from 47 directions",
+  "ok": true,
+  "detail": "clean"
+ },
+ {
+  "check": "Proportions match the photos",
+  "ok": true,
+  "detail": "8.57 to 1 (photos: 9.3 ± 1.2)"
+ },
+ {
+  "check": "The file is small enough to use (40 MB)",
+  "ok": true,
+  "detail": "0.8 MB"
+ }
+]

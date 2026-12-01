@@ -1,0 +1,97 @@
+{
+ "model_sha256": "e63f45d1afc495b7c1be0e9ec269d2166e791265d25691f798413ab87ba43f6e",
+ "parts": {
+  "bowl": {
+   "openings": {
+    "ok": true,
+    "saw": "looked down inside from every side: smooth, shadow only"
+   },
+   "under": {
+    "ok": true,
+    "saw": "smooth, no fan"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "rounded evenly"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "rim smooth all round"
+   },
+   "joins": {
+    "ok": true,
+    "saw": "meets its neighbour, nothing pokes through"
+   },
+   "ends": {
+    "ok": true,
+    "saw": "ends rounded and closed"
+   },
+   "repeats": {
+    "ok": "none",
+    "saw": "nothing repeated"
+   },
+   "prints": {
+    "ok": "none",
+    "saw": "no print on this part"
+   },
+   "clear": {
+    "ok": "none",
+    "saw": "not see-through"
+   },
+   "metal": {
+    "ok": "none",
+    "saw": "not metal"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "plain, same material all round"
+   }
+  },
+  "handle": {
+   "openings": {
+    "ok": true,
+    "saw": "only its own hanging hole, round and clean"
+   },
+   "under": {
+    "ok": true,
+    "saw": "smooth, no fan"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "fillets at the bowl smooth, fold gone; the two tips are small bumps as before"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "edge even, flat face now shaded flat"
+   },
+   "joins": {
+    "ok": true,
+    "saw": "meets its neighbour, nothing pokes through"
+   },
+   "ends": {
+    "ok": true,
+    "saw": "ends rounded and closed"
+   },
+   "repeats": {
+    "ok": "none",
+    "saw": "nothing repeated"
+   },
+   "prints": {
+    "ok": true,
+    "saw": "both lines crisp, not mirrored"
+   },
+   "clear": {
+    "ok": "none",
+    "saw": "not see-through"
+   },
+   "metal": {
+    "ok": "none",
+    "saw": "not metal"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "plain, same material all round"
+   }
+  }
+ }
+}

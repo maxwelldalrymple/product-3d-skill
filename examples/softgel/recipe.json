@@ -1,0 +1,40 @@
+{
+ "kind": "softgel",
+ "length": 2.1,
+ "diameter": 0.82,
+ "blunt": 4.2,
+ "tint": [
+  1.0,
+  0.88,
+  0.26
+ ],
+ "tint_cm": 1.1,
+ "ratio": [
+  0,
+  1,
+  2.56,
+  0.2
+ ],
+ "unseen": [],
+ "size_how": "estimated against the bottle's width (6.5 cm) in the brand's photo",
+ "amber_from": 0.76,
+ "amber_rgb": [
+  255,
+  212,
+  96
+ ],
+ "rim": [
+  1.0,
+  0.5,
+  0.04
+ ],
+ "rim_rough": 0.5,
+ "through": {
+  "keep": 0.35,
+  "middle": [
+   0.93,
+   0.48
+  ],
+  "tol": 0.1
+ }
+}

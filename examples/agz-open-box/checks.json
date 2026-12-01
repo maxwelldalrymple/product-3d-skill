@@ -1,0 +1,32 @@
+[
+ {
+  "check": "Every part is sealed",
+  "ok": true,
+  "detail": "no open edges"
+ },
+ {
+  "check": "Artifact hunt: no holes or gaps from 47 directions (the box alone, then box and sticks together)",
+  "ok": true,
+  "detail": "clean"
+ },
+ {
+  "check": "No stick goes through the box",
+  "ok": true,
+  "detail": "0.10 cm clear"
+ },
+ {
+  "check": "Thirty sticks, as printed on the box",
+  "ok": true,
+  "detail": "30"
+ },
+ {
+  "check": "The front reads: AGZ, Nightly, Rest, Restore, CHOCOLATE",
+  "ok": true,
+  "detail": "100% of the words"
+ },
+ {
+  "check": "The file is small enough to use (40 MB)",
+  "ok": true,
+  "detail": "29.8 MB"
+ }
+]

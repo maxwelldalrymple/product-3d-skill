@@ -1,0 +1,67 @@
+[
+ {
+  "check": "Artifact hunt: no holes or gaps from 47 directions, above and below",
+  "ok": true,
+  "detail": "clean"
+ },
+ {
+  "check": "None of the photo's background is on the skin",
+  "ok": true,
+  "detail": "clean"
+ },
+ {
+  "check": "The skin is sealed: no holes, folds or flipped faces",
+  "ok": true,
+  "detail": "every edge is shared by exactly two faces"
+ },
+ {
+  "check": "Nothing shows through from any of 18 angles, top and bottom included",
+  "ok": true,
+  "detail": "solid from every angle"
+ },
+ {
+  "check": "No seam or crease down either side",
+  "ok": true,
+  "detail": "strongest line 0.0 (limit 2.0: the product's own stripes, or 2 when it has none)"
+ },
+ {
+  "check": "Every word on the front reads up close",
+  "ok": true,
+  "detail": "100% of 27 words"
+ },
+ {
+  "check": "Outline matches the photo",
+  "ok": true,
+  "detail": "99.7% the same"
+ },
+ {
+  "check": "Colours match the photo",
+  "ok": true,
+  "detail": "typical difference 5.0 (under about 8 looks the same in a scene, brightness compared row by row)"
+ },
+ {
+  "check": "Print edges are sharp close up",
+  "ok": true,
+  "detail": "an edge takes 2.4 points of the skin, the worst tenth 2.6 (at most 2.8 and 3.9)"
+ },
+ {
+  "check": "Letter outlines are smooth, not wobbly",
+  "ok": true,
+  "detail": "0.44 px rough, the photo's own letters 0.36"
+ },
+ {
+  "check": "White ink is one white",
+  "ok": true,
+  "detail": "varies 0.0 of 100 (at most 8)"
+ },
+ {
+  "check": "The name reads from a distance (350 px tall, about a fifth of the frame)",
+  "ok": true,
+  "detail": "100% of the name words; all print 63%"
+ },
+ {
+  "check": "Body print reads at 700 px tall",
+  "ok": true,
+  "detail": "89%"
+ }
+]

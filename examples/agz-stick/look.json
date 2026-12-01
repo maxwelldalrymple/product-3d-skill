@@ -1,0 +1,51 @@
+{
+ "model_sha256": "9d673d540d40a9a717eba167fe748e805848176dedb64185e97921fd7db5bd58",
+ "parts": {
+  "product": {
+   "openings": {
+    "ok": "none",
+    "saw": "closed pack, nothing open"
+   },
+   "under": {
+    "ok": true,
+    "saw": "one even colour, no fan or seam"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "all even, none black or pinched"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "top and bottom edges smooth all round"
+   },
+   "joins": {
+    "ok": "none",
+    "saw": "one skin"
+   },
+   "ends": {
+    "ok": true,
+    "saw": "both crimps flat and closed"
+   },
+   "repeats": {
+    "ok": "none",
+    "saw": "nothing repeated"
+   },
+   "prints": {
+    "ok": true,
+    "saw": "crisp on the sheet and close up, not mirrored or doubled"
+   },
+   "clear": {
+    "ok": "none",
+    "saw": "nothing see-through"
+   },
+   "metal": {
+    "ok": "none",
+    "saw": "no metal"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "back runs smoothly purple to orange; the pale band is gone"
+   }
+  }
+ }
+}

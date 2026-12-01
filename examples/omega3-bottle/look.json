@@ -1,0 +1,51 @@
+{
+ "model_sha256": "407b51cc55253f9652e4b1d05104368031f5aae91c16f5b4b362cea7fe58b30a",
+ "parts": {
+  "product": {
+   "openings": {
+    "ok": "none",
+    "saw": "closed pack, nothing open"
+   },
+   "under": {
+    "ok": true,
+    "saw": "one even colour, no fan or seam"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "all even, none black or pinched"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "top and bottom edges smooth all round"
+   },
+   "joins": {
+    "ok": true,
+    "saw": "lid meets neck all round, shadow only"
+   },
+   "ends": {
+    "ok": "none",
+    "saw": "no rope, stick or strap"
+   },
+   "repeats": {
+    "ok": true,
+    "saw": "lid ribs even all round"
+   },
+   "prints": {
+    "ok": true,
+    "saw": "crisp on the sheet and close up, not mirrored or doubled"
+   },
+   "clear": {
+    "ok": "none",
+    "saw": "nothing see-through"
+   },
+   "metal": {
+    "ok": "none",
+    "saw": "no metal"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "plain body colour round the sides and back, no step or smear"
+   }
+  }
+ }
+}

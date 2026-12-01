@@ -1,0 +1,419 @@
+{
+ "model_sha256": "1c1b103483f9a1c415d29d887f8f5ef3652a0b9644231134c2d24abce5840f9e",
+ "parts": {
+  "bottle": {
+   "openings": {
+    "ok": true,
+    "saw": "neck and threads seen from above and every side, no slit"
+   },
+   "under": {
+    "ok": true,
+    "saw": "dimple and foot rings round; underside not in any photo"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "even all round"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "even all round"
+   },
+   "joins": {
+    "ok": true,
+    "saw": "sits in place, checked for flicker and floating"
+   },
+   "ends": {
+    "ok": "none",
+    "saw": "no loose ends"
+   },
+   "repeats": {
+    "ok": true,
+    "saw": "thread turns even"
+   },
+   "prints": {
+    "ok": "none",
+    "saw": "no print on this part"
+   },
+   "clear": {
+    "ok": true,
+    "saw": "walls clean, far wall seen; print not doubled in the viewer"
+   },
+   "metal": {
+    "ok": "none",
+    "saw": "not metal"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "turned part, same all round"
+   }
+  },
+  "drink": {
+   "openings": {
+    "ok": "none",
+    "saw": "closed solid"
+   },
+   "under": {
+    "ok": true,
+    "saw": "smooth"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "even all round"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "even all round"
+   },
+   "joins": {
+    "ok": true,
+    "saw": "sits in place, checked for flicker and floating"
+   },
+   "ends": {
+    "ok": "none",
+    "saw": "no loose ends"
+   },
+   "repeats": {
+    "ok": "none",
+    "saw": "nothing repeated"
+   },
+   "prints": {
+    "ok": "none",
+    "saw": "no print on this part"
+   },
+   "clear": {
+    "ok": "none",
+    "saw": "not see-through"
+   },
+   "metal": {
+    "ok": "none",
+    "saw": "not metal"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "one even green, no clouding or bubbles"
+   }
+  },
+  "foam": {
+   "openings": {
+    "ok": "none",
+    "saw": "closed solid"
+   },
+   "under": {
+    "ok": true,
+    "saw": "smooth"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "even all round"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "even all round"
+   },
+   "joins": {
+    "ok": true,
+    "saw": "sits in place, checked for flicker and floating"
+   },
+   "ends": {
+    "ok": "none",
+    "saw": "no loose ends"
+   },
+   "repeats": {
+    "ok": "none",
+    "saw": "nothing repeated"
+   },
+   "prints": {
+    "ok": "none",
+    "saw": "no print on this part"
+   },
+   "clear": {
+    "ok": "none",
+    "saw": "not see-through"
+   },
+   "metal": {
+    "ok": "none",
+    "saw": "not metal"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "plain foam, no bubbles"
+   }
+  },
+  "lid": {
+   "openings": {
+    "ok": true,
+    "saw": "inside smooth"
+   },
+   "under": {
+    "ok": true,
+    "saw": "smooth"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "even all round"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "even all round"
+   },
+   "joins": {
+    "ok": true,
+    "saw": "sits in place, checked for flicker and floating"
+   },
+   "ends": {
+    "ok": "none",
+    "saw": "no loose ends"
+   },
+   "repeats": {
+    "ok": "none",
+    "saw": "nothing repeated"
+   },
+   "prints": {
+    "ok": "none",
+    "saw": "no print on this part"
+   },
+   "clear": {
+    "ok": "none",
+    "saw": "not see-through"
+   },
+   "metal": {
+    "ok": true,
+    "saw": "streaks run round, bow-tie shine, no wrap line seen"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "turned part, same all round"
+   }
+  },
+  "lid_print": {
+   "openings": {
+    "ok": "none",
+    "saw": "closed solid"
+   },
+   "under": {
+    "ok": true,
+    "saw": "smooth"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "even all round"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "even all round"
+   },
+   "joins": {
+    "ok": true,
+    "saw": "sits in place, checked for flicker and floating"
+   },
+   "ends": {
+    "ok": "none",
+    "saw": "no loose ends"
+   },
+   "repeats": {
+    "ok": "none",
+    "saw": "nothing repeated"
+   },
+   "prints": {
+    "ok": true,
+    "saw": "AG1 and R filled right, not mirrored from above"
+   },
+   "clear": {
+    "ok": "none",
+    "saw": "not see-through"
+   },
+   "metal": {
+    "ok": "none",
+    "saw": "not metal"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "turned part, same all round"
+   }
+  },
+  "liner": {
+   "openings": {
+    "ok": true,
+    "saw": "ring open through the middle as it should be"
+   },
+   "under": {
+    "ok": true,
+    "saw": "smooth"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "even all round"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "even all round"
+   },
+   "joins": {
+    "ok": true,
+    "saw": "sits in place, checked for flicker and floating"
+   },
+   "ends": {
+    "ok": "none",
+    "saw": "no loose ends"
+   },
+   "repeats": {
+    "ok": "none",
+    "saw": "nothing repeated"
+   },
+   "prints": {
+    "ok": "none",
+    "saw": "no print on this part"
+   },
+   "clear": {
+    "ok": "none",
+    "saw": "not see-through"
+   },
+   "metal": {
+    "ok": "none",
+    "saw": "not metal"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "turned part, same all round"
+   }
+  },
+  "plug": {
+   "openings": {
+    "ok": "none",
+    "saw": "closed solid"
+   },
+   "under": {
+    "ok": true,
+    "saw": "smooth"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "even all round"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "even all round"
+   },
+   "joins": {
+    "ok": true,
+    "saw": "sits in place, checked for flicker and floating"
+   },
+   "ends": {
+    "ok": "none",
+    "saw": "no loose ends"
+   },
+   "repeats": {
+    "ok": "none",
+    "saw": "nothing repeated"
+   },
+   "prints": {
+    "ok": "none",
+    "saw": "no print on this part"
+   },
+   "clear": {
+    "ok": "none",
+    "saw": "not see-through"
+   },
+   "metal": {
+    "ok": true,
+    "saw": "plain steel, no streaks on it"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "turned part, same all round"
+   }
+  },
+  "print": {
+   "openings": {
+    "ok": "none",
+    "saw": "closed solid"
+   },
+   "under": {
+    "ok": true,
+    "saw": "smooth"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "even all round"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "even all round"
+   },
+   "joins": {
+    "ok": true,
+    "saw": "sits in place, checked for flicker and floating"
+   },
+   "ends": {
+    "ok": "none",
+    "saw": "no loose ends"
+   },
+   "repeats": {
+    "ok": "none",
+    "saw": "nothing repeated"
+   },
+   "prints": {
+    "ok": true,
+    "saw": "letters clean, A's foot open, R right way round"
+   },
+   "clear": {
+    "ok": "none",
+    "saw": "not see-through"
+   },
+   "metal": {
+    "ok": "none",
+    "saw": "not metal"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "turned part, same all round"
+   }
+  },
+  "scale": {
+   "openings": {
+    "ok": "none",
+    "saw": "closed solid"
+   },
+   "under": {
+    "ok": true,
+    "saw": "smooth"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "even all round"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "even all round"
+   },
+   "joins": {
+    "ok": true,
+    "saw": "sits in place, checked for flicker and floating"
+   },
+   "ends": {
+    "ok": "none",
+    "saw": "no loose ends"
+   },
+   "repeats": {
+    "ok": true,
+    "saw": "marks even"
+   },
+   "prints": {
+    "ok": true,
+    "saw": "numerals right way round from outside; set in Arial, small on the sheet, checked in the viewer"
+   },
+   "clear": {
+    "ok": "none",
+    "saw": "not see-through"
+   },
+   "metal": {
+    "ok": "none",
+    "saw": "not metal"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "turned part, same all round"
+   }
+  }
+ }
+}

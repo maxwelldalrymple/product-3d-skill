@@ -1,0 +1,51 @@
+{
+ "model_sha256": "cebc55d64c73a3c0c3e929d0f743f00eeac9da06bad0ab11587ed381b6d665c4",
+ "parts": {
+  "softgel": {
+   "openings": {
+    "ok": "none",
+    "saw": "closed pack, nothing open"
+   },
+   "under": {
+    "ok": true,
+    "saw": "one even colour, no fan or seam"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "all even, none black or pinched"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "top and bottom edges smooth all round"
+   },
+   "joins": {
+    "ok": "none",
+    "saw": "one body"
+   },
+   "ends": {
+    "ok": true,
+    "saw": "both ends round"
+   },
+   "repeats": {
+    "ok": "none",
+    "saw": "nothing repeated"
+   },
+   "prints": {
+    "ok": "none",
+    "saw": "no print"
+   },
+   "clear": {
+    "ok": true,
+    "saw": "pale middle, amber tips and rim, nothing doubled"
+   },
+   "metal": {
+    "ok": "none",
+    "saw": "no metal"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "same all round"
+   }
+  }
+ }
+}

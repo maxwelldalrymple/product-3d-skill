@@ -1,0 +1,97 @@
+{
+ "model_sha256": "72e7f5a672804cbc0e9ab676b32d83ff146d50722c2b79b01fe5fc4a1cb0f622",
+ "parts": {
+  "box": {
+   "openings": {
+    "ok": true,
+    "saw": "inside clean from straight above and over all four rims: slits gone, patch on the floor is sunlight"
+   },
+   "under": {
+    "ok": true,
+    "saw": "one brown"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "rounded evenly"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "white board edge the same thickness all round"
+   },
+   "joins": {
+    "ok": true,
+    "saw": "meets its neighbour, nothing pokes through"
+   },
+   "ends": {
+    "ok": true,
+    "saw": "ends rounded and closed"
+   },
+   "repeats": {
+    "ok": "none",
+    "saw": "nothing repeated"
+   },
+   "prints": {
+    "ok": true,
+    "saw": "crisp, not mirrored, outside only"
+   },
+   "clear": {
+    "ok": "none",
+    "saw": "not see-through"
+   },
+   "metal": {
+    "ok": "none",
+    "saw": "not metal"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "sides and back plain gradient"
+   }
+  },
+  "stick": {
+   "openings": {
+    "ok": "none",
+    "saw": "closed stick"
+   },
+   "under": {
+    "ok": true,
+    "saw": "smooth, no fan"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "rounded evenly"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "rim smooth all round"
+   },
+   "joins": {
+    "ok": true,
+    "saw": "meets its neighbour, nothing pokes through"
+   },
+   "ends": {
+    "ok": true,
+    "saw": "ends rounded and closed"
+   },
+   "repeats": {
+    "ok": true,
+    "saw": "thirty of one stick, checked clear of walls; sheet shows one"
+   },
+   "prints": {
+    "ok": true,
+    "saw": "crisp, not mirrored, outside only"
+   },
+   "clear": {
+    "ok": "none",
+    "saw": "not see-through"
+   },
+   "metal": {
+    "ok": "none",
+    "saw": "not metal"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "back has no band"
+   }
+  }
+ }
+}

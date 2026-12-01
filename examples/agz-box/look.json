@@ -1,0 +1,51 @@
+{
+ "model_sha256": "d17d0e976da91a963d644372f86e88d32597e69e087d840ea1d1719139257714",
+ "parts": {
+  "product": {
+   "openings": {
+    "ok": "none",
+    "saw": "closed pack, nothing open"
+   },
+   "under": {
+    "ok": true,
+    "saw": "underside one brown, the old strip and smudge are gone"
+   },
+   "corners": {
+    "ok": true,
+    "saw": "all even, none black or pinched"
+   },
+   "rims": {
+    "ok": true,
+    "saw": "top and bottom edges smooth all round"
+   },
+   "joins": {
+    "ok": "none",
+    "saw": "one skin"
+   },
+   "ends": {
+    "ok": "none",
+    "saw": "no rope, stick or strap"
+   },
+   "repeats": {
+    "ok": "none",
+    "saw": "nothing repeated"
+   },
+   "prints": {
+    "ok": true,
+    "saw": "crisp on the sheet and close up, not mirrored or doubled"
+   },
+   "clear": {
+    "ok": "none",
+    "saw": "nothing see-through"
+   },
+   "metal": {
+    "ok": "none",
+    "saw": "no metal"
+   },
+   "unseen": {
+    "ok": true,
+    "saw": "plain body colour round the sides and back, no step or smear"
+   }
+  }
+ }
+}

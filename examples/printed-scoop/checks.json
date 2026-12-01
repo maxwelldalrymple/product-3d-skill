@@ -1,0 +1,32 @@
+[
+ {
+  "check": "Every part is sealed",
+  "ok": true,
+  "detail": "no open edges"
+ },
+ {
+  "check": "Artifact hunt: no holes or gaps from 47 directions, besides the scoop's own hanging hole",
+  "ok": true,
+  "detail": "clean"
+ },
+ {
+  "check": "Outline from above matches the photo",
+  "ok": true,
+  "detail": "97.6% the same"
+ },
+ {
+  "check": "Print edges are sharp close up",
+  "ok": true,
+  "detail": "an edge takes 2.2 points of the print, the worst tenth 2.3 (at most 2.8 and 3.9)"
+ },
+ {
+  "check": "The top reads: DAILY NUTRITION, GUT HEALTH SUPPORT",
+  "ok": true,
+  "detail": "100% of the words"
+ },
+ {
+  "check": "The file is small enough to use (40 MB)",
+  "ok": true,
+  "detail": "1.0 MB"
+ }
+]
